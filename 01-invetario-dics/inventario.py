@@ -19,8 +19,8 @@ def saldo_por_sku(movimientos):
             #stock[sku] = saldo + moviento["cantidad"]
         elif moviento["cantidad"] <= stock[sku]:
             stock[sku] -= moviento["cantidad"]
-        print(stock)
+        #print(stock)
 
     return stock
 
-print(saldo_por_sku(movimientos))
+#print(saldo_por_sku(movimientos))
