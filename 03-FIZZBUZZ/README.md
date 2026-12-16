@@ -1,0 +1,3 @@
+##Tu explicación, corregida (nivel A2)
+
+"I have a function called fizzbuzz. It receives one parameter: a number. First, I create an empty string called salida. If the number is divisible by 3, I add 'Fizz'. If it is divisible by 5, I add 'Buzz'. Finally, the function returns salida or n. The or operator returns the first truthy value, from left to right. If all values are falsy, it returns the last one. Outside the function, I have a for loop from 1 to 100, and in each iteration I call the function."
